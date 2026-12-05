@@ -37,10 +37,10 @@ GIT
 
 GIT
   remote: https://github.com/shanti-uva/ffi-icu.git
-  revision: d8284d32cd0d98c35ad24055b8ccd9fe6b8504c7
-  tag: v0.5.5
+  revision: 24c144bbf84f75ccffa6f150d46aeeb520b9960f
+  tag: v0.5.6
   specs:
-    ffi-icu (0.5.5)
+    ffi-icu (0.5.6)
       bigdecimal (~> 3.1)
       ffi (~> 1.0, >= 1.0.9)
       stringio (~> 3.0)
@@ -572,7 +572,7 @@ DEPENDENCIES
   delayed_job_active_record
   dictionary_to_terms (= 0.4.5)!
   dynamic_form
-  ffi-icu (= 0.5.5)!
+  ffi-icu (= 0.5.6)!
   flare (= 1.5.1)!
   hpricot!
   interface_utils (= 2.5.0)!

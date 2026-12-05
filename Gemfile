@@ -60,7 +60,7 @@ gem 'complex_dates',              '2.4.5',        github: 'thl/complex_dates',  
 gem 'complex_scripts',            '3.2.8',        github: 'thl/complex_scripts',             tag: 'v3.2.8' #path: '../../thl/engines/complex_scripts'
 gem 'dictionary_to_terms',        '0.4.5',        github: 'shanti-uva/dictionary_to_terms',  tag: 'v0.4.5' #path: '../engines/dictionary_to_terms'
 gem 'interface_utils',            '2.5.0',        github: 'thl/interface_utils',             tag: 'v2.5.0' #path: '../../thl/engines/interface_utils'
-gem 'ffi-icu',                    '0.5.5',        github: 'shanti-uva/ffi-icu',              tag: 'v0.5.5' #path: '../engines/ffi-icu'
+gem 'ffi-icu',                    '0.5.6',        github: 'shanti-uva/ffi-icu',              tag: 'v0.5.6' #path: '../engines/ffi-icu'
 gem 'flare',                      '1.5.1',        github: 'shanti-uva/flare',                tag: 'v1.5.1' #path: '../engines/flare'
 gem 'kmaps_engine',               '7.1.1',        github: 'shanti-uva/kmaps_engine',         tag: 'v7.1.1' #path: '../engines/kmaps_engine'
 gem 'mms_integration',            '2.5.1',        github: 'thl/mms_integration',             tag: 'v2.5.1' #branch: 'without-local', path: '../../thl/engines/mms_integration'
